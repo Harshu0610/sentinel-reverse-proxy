@@ -1,4 +1,5 @@
 Sentinel Reverse Proxy:
+
 Sentinel is a high-performance, dynamic reverse proxy built for modern microservices architecture.
 
 Traditional reverse proxies depend on static configuration files. Every time you want to change a route, you must restart the server, which can cause downtime and operational risk. Sentinel solves this problem by allowing routing changes in real time without restarting the system.
